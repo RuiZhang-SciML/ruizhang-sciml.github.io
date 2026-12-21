@@ -1,0 +1,2 @@
+const menu=document.querySelector('button');menu.onclick=()=>{menu.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('open'))};
+const filter=document.querySelector('#filter');if(filter){filter.oninput=()=>{let n=0;for(let p of document.querySelectorAll('.paper')){p.hidden=!p.textContent.toLowerCase().includes(filter.value.trim().toLowerCase());if(!p.hidden)n++}document.querySelector('output').textContent=n? n+(n===1?' result':' results'):'No matches. Try a different author, topic or year.'};filter.oninput()}
